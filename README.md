@@ -5,15 +5,16 @@ CPU unter dem Mikroskop
 ## Nach Neuem gieren, Wissen schaffen, Ängsten begegnen
 Black Boxes Art sind Erreger weil wir wissen wollen was drin ist.  
 Fast alle Mikrochips und viele Computer sind tatsächlich schwarze Kisten.  
-Die komplexesten Maschinen, künstliche Intelligenzen, und auch zufällig Agierendes sowie Kaputtes sind magisch.  
-Magisch ist, wenn wir etwas nicht verstehen, und wissen, dass wir es nicht verstehen.  
-Wenn wir glauben etwas verstanden zu haben, dann ist es nicht mehr magisch.  
-Wenn wir aber wissen, dass wir etwas nicht verstehen, so reizt es. Es entsteht vielleicht Angst vor dem Fremden oder Neugier.  
+Die komplexesten Maschinen, "künstliche Intelligenz", sowie zufällig Agierendes oder Kaputtes, sind magisch.  
+Magisch ist, wenn wir etwas nicht verstehen, und wissen, dass wir es nicht verstehen.    
 Es reicht schon aus ein einziges Kettenglied einer kausalen Kette im Verborgenen zu lassen um Magie zu erzeugen.  
+Wenn wir glauben etwas verstanden zu haben, dann ist es nicht mehr magisch.  
+Wenn wir aber wissen, dass wir etwas nicht verstehen, so reizt es. Es entsteht vielleicht Angst vor dem Fremden oder Neugier.
 
 ## Das Problem
 
 Das Ausbleiben der Wahrnehmung von Kausalkettengliedern in moderner Technologie bewirkt Missverständnisse und Ängste an Stellen, an denen diese "Magie" nicht erwünscht ist.  
+Diskrete Elektronik wird kaum noch unterrichtet, das Wissen darüber, wie die Schnittstelle zwischen Mensch und Technik real funktioniert verschwimmt.  
 Der Mensch ist dazu geneigt Eigenschaften von Apparaten metaphorisch zu beschreiben. Strom “fließt”. Selbst die Wissenschaft besetzt beispielsweise in zwei sehr unterschiedlichen und voneinander abgetrennten Bereichen die selben Begriffe für unterschiedliche Dinge – die “neuro-science” und “computational neuro-science” teilen sich sogar fast den selben Namen. Die Begriffe wurden von der Neurowissenschaft als biologische Begriffe geprägt und werden nun für Technik, die etwas völlig anderes ist, verwendet. Das generiert Missverständnisse.  
 Ich habe Menschen kennen gelernt die zwischen Mensch und Maschine nicht mehr unterscheiden können.  
 
