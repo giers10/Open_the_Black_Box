@@ -26,10 +26,10 @@ Design von komplex-technischem kann transparent gestaltet werden um diesen Probl
 - Bau- und Schaltpläne öffentlich machen
 
 #### Logik verstehen   
-In einem modernen Prozessor befinden sich zehn Milliarde Transistoren auf drei mal vier Centimeter Fläche, und die sind überall um uns herum. Da blickt kaum jemand mehr durch.  
-"Computation" soll einfach verstehanden und begriffen werden können.  
-
-Computerlogik benötigt im Grunde nichts weiter als Transistoren. Weiter muss Eingabe (Knöpfe) so wie Ausgabe (Pixelmatrix) verstanden werden.   
+In einem modernen Prozessor befinden sich zehn Milliarde Transistoren auf drei mal vier Centimeter Fläche, und die sind überall um uns herum. Da blickt kaum jemand mehr durch.   
+"Computation" an sich kann dennoch einfach verstanden und begriffen werden.  
+Computerlogik benötigt im Grunde nichts weiter als Transistoren.  
+Weiter müssen Eingabe (Knöpfe) so wie Ausgabe (Pixelmatrix) verstanden werden.   
 
 1. In Minecraft kann elektronische Logik intuitiv erlernt werden. Es werden hier von Laien ganze Computer nachgebaut - dies kann als Vermittlung genutzt werden, siehe Ordner ["Computer in Minecraft"](Computer%20in%20Minecraft)  
 
