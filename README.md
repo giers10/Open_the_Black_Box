@@ -4,7 +4,7 @@ CPU unter dem Mikroskop
 
 ## Nach Neuem gieren, Wissen schaffen, Ängsten begegnen
 Black Boxes Art sind Erreger weil wir wissen wollen was drin ist.  
-Fast alle Mikrochips und viele Computer sind tatsächlich schwarze Kisten.
+Fast alle Mikrochips und viele Computer sind tatsächlich schwarze Kisten.  
 Die komplexesten Maschinen, künstliche Intelligenzen, und auch zufällig Agierendes sowie Kaputtes sind magisch.  
 Magisch ist, wenn wir etwas nicht verstehen, und wissen, dass wir es nicht verstehen.  
 Wenn wir glauben etwas verstanden zu haben, dann ist es nicht mehr magisch.  
