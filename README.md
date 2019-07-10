@@ -9,7 +9,7 @@ Die komplexesten Maschinen, künstliche Intelligenzen, und auch zufällig Agiere
 Magisch ist, wenn wir etwas nicht verstehen, und wissen, dass wir es nicht verstehen.  
 Wenn wir glauben etwas verstanden zu haben, dann ist es nicht mehr magisch.  
 Wenn wir aber wissen, dass wir etwas nicht verstehen, so reizt es. Es entsteht vielleicht Angst vor dem Fremden oder Neugier.  
-Es reicht schon aus ein einziges Kettenglied einer kausalen Kette zu verschleiern, im Verborgenen zu lassen, um Magie zu erzeugen, beziehungsweise ein einziges Kettenglied einer kausalen Kette von Ereignissen nicht wahrzunehmen, um etwas als magisch zu (miss)verstehen.  
+Es reicht schon aus ein einziges Kettenglied einer kausalen Kette im Verborgenen zu lassen um Magie zu erzeugen.  
 
 ## Das Problem
 
@@ -21,7 +21,7 @@ Ich bin der Überzeugung, dass eine Überhöhung von Technologie durch Verständ
 
 ## Konkrete Ansätze  
 #### Transparentdesign   
-Design im allgemeinen soll transparent gestalten sein und erfüllt dann unter diesem Aspekt auch einen didaktischen Auftrag.  
+Design von komplex-technischem kann transparent gestaltet werden um diesen Problemen vorzubeugen:  
 - Bau- und Schaltpläne öffentlich machen
 
 #### Logik verstehen   
