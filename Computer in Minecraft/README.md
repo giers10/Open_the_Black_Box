@@ -8,6 +8,6 @@ Dies fand spielerisch statt und brachte viel Spaß (gut für Kinder).
 
 Knopfdruck löst mathematische Addition oder Subraktion des Wertes im Speicher wieder, welcher auf Vertikaler oder Horizontaler Linie auf dem Bildschirm als via AND-Gate exklusiv angesteuerten Pixel ausgegeben wird.  
 
-![Funktion der Map](https://giers10.uber.space/giers10/Open_the_Black_Box/raw/branch/master/Computer%20in%20Minecraft/io.gif)
+![Funktion der Map](../io.gif)
 
 Der Ordner "redstone" beinhaltet die Minecraft-Karte.  
