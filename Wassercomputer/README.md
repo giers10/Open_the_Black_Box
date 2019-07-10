@@ -7,4 +7,4 @@ Hierbei werden durch kindshandliche Rohre ein Stecksystem gebastelt, durch welch
 - Input: Knöpfe / Wasserspiel   
 - Output: Screen (Eine Pixelmatrix mit Zustand: "Ohne Wasser" "Voller Wasser" statt "Licht an" "Licht aus")
 
-![röhren](röhren.png)
+![röhren](../Wassercomputer/röhren.png)
