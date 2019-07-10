@@ -1,3 +1,3 @@
 # Simuliertes Lochkartengerät
 ### Lochkartenalgorithmenleseapparat basierend auf simulierter Physik
-![anim](prim.gif)
+![anim](/Simuliertes%20Lochkartengerät/prim.gif)
