@@ -36,7 +36,7 @@ Weiter müssen Eingabe (Knöpfe) so wie Ausgabe (Pixelmatrix) verstanden werden.
 2. Aus dem Selbstversuch heraus entstand die Einsicht, dass Computation auch mit Logik auf Basis von Wasser-Rohrsystemen gemacht werden kann. Eine Toilettenwasserkasten zum Beispiel funktioniert ähnlich wie ein Transistor. Weiteres im Ordner ["Wassercomputer"](Wassercomputer)
 
 3. Auch aus einfach selbst zu bauenden Elektromagneten lassen sich Transistoren bauen - mit Nägeln und Draht.  
-Mit diesen Mitteln aus einem Raum einen Computer zu bauen wird im Ordner ["Desintegrierte Schaltung"](Desingegrierte%20Schaltung) behandelt.  
+Mit diesen Mitteln aus einem Raum einen Computer zu bauen wird im Ordner ["Desintegrierte Schaltung"](Desintegrierte%20Schaltung) behandelt.  
 
 4. Die Ursprünge der algorithmischen Automatisierung finden sich im Jacquard Webstuhl so wie weiteren Lochkartengeräten.  
 Eine einfach zu begreifende Simulation für deren Funktionsweise wird bearbeitet im Ordner ["Simuliertes Lochkartengerät"](Simuliertes%20Lochkartengerät)
