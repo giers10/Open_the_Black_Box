@@ -2,7 +2,7 @@
 ## Logik gebaut mit einfachen handwerklichen Mitteln
 Mit Transistoren lässt sich Computerlogik bauen.  
 Ein Transistor funktioniert prinzipiell genau gleich wie ein Relais.  
-Beide sind elektronisch bedienbare Schalter.  
+Beide sind elektronisch steuerbare Schalter.  
 
 Skizze Relais:  
 ![Relais](../Desintegrierte%20Schaltung/Bilder/6.png)
