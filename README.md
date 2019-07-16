@@ -3,7 +3,7 @@
 CPU unter dem Mikroskop
 
 ## Nach Neuem gieren, Wissen schaffen, Ängsten begegnen
-Black Boxes aller Art sind Erreger weil wir nicht wissene was sich darin befindet.  
+Black Boxes aller Art sind Erreger weil wir nicht wissen was sich darin befindet.  
 Fast alle Mikrochips und viele Computer sind tatsächlich schwarze Kisten.  
 Die komplexesten Maschinen, "künstliche Intelligenz", sowie zufällig Agierendes oder Kaputtes, sind magisch.  
 Magisch ist, wenn wir etwas nicht verstehen, und wissen, dass wir es nicht verstehen.    
