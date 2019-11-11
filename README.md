@@ -5,7 +5,7 @@ CPU unter dem Mikroskop
 ## Nach Neuem gieren, Wissen schaffen, Ängsten begegnen
 Black Boxes aller Art sind Erreger weil wir nicht wissen was sich darin befindet.  
 Fast alle Mikrochips und viele Computer sind tatsächlich schwarze Kisten.  
-Die komplexesten Maschinen, "künstliche Intelligenz", sowie zufällig Agierendes oder Kaputtes, wirken fast magisch wenn man nicht versteht wie sie funktionieren.  
+Die komplexesten Maschinen, "künstliche Intelligenz", sowie zufällig Agierendes oder Kaputtes, wirken fast magisch, nur, weil man nicht versteht wie sie funktionieren.  
 Es reicht schon aus ein einziges Kettenglied einer kausalen Kette im Verborgenen zu lassen um Magie zu erzeugen.  
 Es entsteht Angst vor dem Fremden oder Neugier.
 
